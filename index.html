@@ -6,11 +6,11 @@
 
 <title>Rony Zeenaldeen | Backend &amp; Distributed Systems Engineer — Go, Python, Java (Spring Boot)</title>
 <meta name="description" content="Rony Zeenaldeen — Backend &amp; Distributed Systems Engineer (4+ years) building production-grade backend systems in Go (Golang), Python and Java (Spring Boot 3): event-driven architectures, microservices, multi-tenant platforms and live AI integration pipelines. PostgreSQL queries cut from ~2000ms to under 50ms, 60–70% lower API latency, 65% lower database load.">
-<meta name="keywords" content="Rony Zeenaldeen, Backend Engineer, Distributed Systems Engineer, Backend &amp; Distributed Systems Engineer, Go Developer, Golang, Python, Java, Spring Boot 3, Django, FastAPI, Microservices, Event-Driven Architecture, Multi-Tenant SaaS, Apache Kafka, RabbitMQ, PostgreSQL, Redis, pgvector, Kubernetes, Terraform, Ansible, Prometheus, Grafana, AI Integration, Mizan AI, NeuroSeek AI, PulmoSight, FastAPI contributor, pydantic-settings, langchaingo, Germany, Netherlands, EU Blue Card">
+<meta name="keywords" content="Rony Zeenaldeen, Backend Engineer, Distributed Systems Engineer, Backend &amp; Distributed Systems Engineer, Go Developer, Golang, Python, Java, Spring Boot 3, Django, FastAPI, Microservices, Event-Driven Architecture, Multi-Tenant SaaS, Apache Kafka, RabbitMQ, PostgreSQL, Redis, pgvector, Kubernetes, Terraform, Ansible, Prometheus, Grafana, AI Integration, Mizan AI, NeuroSeek AI, PulmoSight, pydantic-settings contributor, Germany, Netherlands, EU Blue Card">
 <meta name="author" content="Rony Zeenaldeen">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://rony-zenalden.github.io/">
-<link rel="alternate" type="application/pdf" href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" title="Rony Zeenaldeen — Resume (PDF)">
+<link rel="alternate" type="application/pdf" href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" title="Rony Zeenaldeen — Resume (PDF)">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rony-zenalden.github.io/">
@@ -73,7 +73,7 @@
   --border-hover: #2f3b4d;
   --text:      #e6edf3;
   --muted:     #93a1b1;
-  --faint:     #5c6b7a;
+  --faint:     #7d8b9b;   /* ≥4.5:1 on every surface (WCAG AA) */
   --accent:    #35d6a4;   /* emerald signal        */
   --accent-2:  #4aa8ff;   /* cyber-blue, sparing   */
   --accent-dim:  rgba(53,214,164,0.12);
@@ -261,10 +261,10 @@ img{max-width:100%;display:block}
 }
 .skill-group:hover{border-color:var(--border-hover);transform:translateY(-3px)}
 .skill-group-title{
-  display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;
+  display:flex;align-items:flex-start;gap:9px;font-size:14px;font-weight:700;
   margin-bottom:16px;letter-spacing:-0.01em;
 }
-.skill-group-title .dot{width:8px;height:8px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+.skill-group-title .dot{flex-shrink:0;width:8px;height:8px;margin-top:7px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
 .skill-tags{display:flex;flex-wrap:wrap;gap:7px}
 .tag{
   font-family:var(--mono);font-size:12px;color:var(--muted);
@@ -313,7 +313,7 @@ img{max-width:100%;display:block}
   background:var(--accent-dim);border:1px solid var(--accent-line);
   padding:4px 10px;border-radius:100px;margin-bottom:14px;
 }
-.badge-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .badge-code{color:var(--accent-2);background:var(--blue-dim);border-color:rgba(74,168,255,0.3)}
 .badge-code .badge-dot{background:var(--accent-2);animation:none}
 .project-name{font-size:17px;font-weight:700;letter-spacing:-0.01em;margin-bottom:10px;line-height:1.25}
@@ -371,7 +371,7 @@ img{max-width:100%;display:block}
 .lang-bar{height:5px;background:var(--bg-elev);border-radius:100px;overflow:hidden}
 .lang-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:100px;transition:width 1.1s cubic-bezier(.2,.7,.3,1)}
 /* form */
-.contact-form-wrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
+.contact-form-wrap{align-self:start;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
 .form-title{font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:6px}
 .form-hint{font-size:13px;color:var(--muted);margin-bottom:20px}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -435,7 +435,7 @@ footer{border-top:1px solid var(--border);margin-top:40px}
       <li><a href="#opensource">Open Source</a></li>
       <li><a href="#certifications">Certs</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" download class="nav-cv">↓ Resume</a></li>
+      <li><a href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" download class="nav-cv">↓ Resume</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -451,7 +451,7 @@ footer{border-top:1px solid var(--border);margin-top:40px}
   <a href="#opensource" class="mobile-link">Open Source</a>
   <a href="#certifications" class="mobile-link">Certifications</a>
   <a href="#contact" class="mobile-link">Contact</a>
-  <a href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" download class="mobile-link m-cv">↓ Download Resume</a>
+  <a href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" download class="mobile-link m-cv">↓ Download Resume</a>
 </div>
 
 <!-- HERO -->
@@ -470,7 +470,7 @@ footer{border-top:1px solid var(--border);margin-top:40px}
       <span class="hero-metric">65% lower database load</span>.
     </p>
     <div class="hero-cta">
-      <a href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" download class="btn btn-primary">↓ Download Resume</a>
+      <a href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" download class="btn btn-primary">↓ Download Resume</a>
       <a href="https://github.com/Rony-ZenAlden" target="_blank" rel="noopener" class="btn btn-secondary">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
         Explore GitHub
@@ -796,43 +796,31 @@ footer{border-top:1px solid var(--border);margin-top:40px}
   </div>
 
   <div class="subhead">// Upstream contributions to frameworks I run in production</div>
-  <div class="projects-grid">
+  <div class="projects-featured" style="margin-bottom:0">
 
     <div class="project-card">
-      <div class="project-badge badge-code"><span class="badge-dot"></span> FastAPI · PR #12066</div>
+      <div class="project-badge badge-code"><span class="badge-dot"></span> FastAPI · Review on PR #12066</div>
       <div class="project-name">Dependency-Teardown Deadlock</div>
-      <div class="project-desc">Reproduced a <strong>dependency-teardown deadlock under concurrent load</strong> (AnyIO threadpool exhaustion), verified the maintainer&rsquo;s fix, and identified a residual gap when the blocking resource is acquired pre-yield.</div>
+      <div class="project-desc">Reproduced a <strong>threadpool-exhaustion deadlock under concurrent load</strong> (sync <code>yield</code> dependencies holding a blocking resource while response validation waited for a thread), confirmed a community-proposed patch fixed it, and reported a case it missed (resource acquired before <code>yield</code>). FastAPI later addressed the issue with <code>Depends(max_concurrency=...)</code> in 0.163.0.</div>
       <div class="project-tech">
         <span class="tech-pill">Python</span><span class="tech-pill">FastAPI</span><span class="tech-pill">AnyIO</span>
         <span class="tech-pill">Concurrency</span>
       </div>
-      <a href="https://github.com/fastapi/fastapi/pull/12066#issuecomment-5061329766" target="_blank" rel="noopener" class="project-link">↗ View Contribution</a>
+      <a href="https://github.com/fastapi/fastapi/pull/12066#issuecomment-5061329766" target="_blank" rel="noopener" class="project-link">↗ View Analysis</a>
     </div>
 
     <div class="project-card">
       <div class="project-badge badge-code"><span class="badge-dot"></span> pydantic-settings · PR #920</div>
       <div class="project-name">Generic Secret-Subclass Detection Fix</div>
-      <div class="project-desc">Official contributor: root-caused and fixed a <strong>generic-subclass detection bug</strong> breaking Secret-type subclasses on env-var loading — <strong>merged and shipped in v2.15.0</strong> — with a full regression suite added — ruff/mypy clean. Also scoped a design question on pydantic&rsquo;s method-detection internals directly with the maintainer team.</div>
+      <div class="project-desc">Fixed subclasses of the generic <code>Secret[T]</code> type <strong>crashing on env-var loading</strong>: they were misclassified as JSON-decoded complex fields. <strong>Merged and shipped in v2.15.0</strong>, with a regression test.</div>
       <div class="project-tech">
         <span class="tech-pill">Python</span><span class="tech-pill">Pydantic</span><span class="tech-pill">Type Resolution</span>
         <span class="tech-pill">pytest</span>
       </div>
       <div class="project-links">
         <a href="https://github.com/pydantic/pydantic-settings/pull/920" target="_blank" rel="noopener" class="project-link">↗ View PR #920</a>
-        <a href="https://github.com/pydantic/pydantic/issues/10177#issuecomment-5060875380" target="_blank" rel="noopener" class="project-link">↗ Issue #10177</a>
         <a href="https://github.com/pydantic/pydantic-settings/graphs/contributors" target="_blank" rel="noopener" class="project-link">↗ Contributor Graph</a>
       </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-badge badge-code"><span class="badge-dot"></span> langchaingo · PR #1513</div>
-      <div class="project-name">Anthropic Tool-Call Content Loss</div>
-      <div class="project-desc">Fixed the <strong>Anthropic-integration handler dropping tool-call content</strong> on multi-part AI messages, with unit tests covering the regression — <code>go vet</code> / golangci-lint clean.</div>
-      <div class="project-tech">
-        <span class="tech-pill">Go</span><span class="tech-pill">langchaingo</span><span class="tech-pill">LLM Tooling</span>
-        <span class="tech-pill">Unit Testing</span>
-      </div>
-      <a href="https://github.com/tmc/langchaingo/pull/1513" target="_blank" rel="noopener" class="project-link">↗ View PR #1513</a>
     </div>
 
   </div>
@@ -924,7 +912,7 @@ footer{border-top:1px solid var(--border);margin-top:40px}
         <a href="https://github.com/Rony-ZenAlden" target="_blank" rel="noopener" class="contact-item">
           <span class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg></span> github.com/Rony-ZenAlden
         </a>
-        <a href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" download class="contact-item">
+        <a href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" download class="contact-item">
           <span class="icon">↓</span> Download Resume (PDF)
         </a>
       </div>
@@ -1000,7 +988,7 @@ footer{border-top:1px solid var(--border);margin-top:40px}
         <a href="mailto:ronizenalden@gmail.com" aria-label="Email">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
         </a>
-        <a href="Rony_Zeenaldeen_Backend_Systems_Engineer.pdf" download aria-label="Download Resume">
+        <a href="Rony_Zeenaldeen_Backend_Distributed_Systems_Engineer.pdf" download aria-label="Download Resume">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         </a>
       </div>
